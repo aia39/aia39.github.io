@@ -1,0 +1,11 @@
+main:
+  - title: "Publications"
+    url: /publications/
+  - title: "Projects"
+    url: /portfolio/
+  - title: "Achievements"
+    url: /achievements/
+  - title: "CV"
+    url: /cv/
+  - title: "Gallery"
+    url: /gallery/
