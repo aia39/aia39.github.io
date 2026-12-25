@@ -17,9 +17,13 @@ Research interests
 ------
 Computational imaging with machine learning, MRI, and computer vision. My current project is ungated perfusion cardiac MRI reconstruction using deep learning.
 
-Ongoing research
+Ongoing Research
 ------
-* Ungated MRI perfusion imaging using deep learning
+* Ungated Myocardial MRI perfusion image reconstruction using deep learning
+* Myocardial MRI perfusion and T1w image registration using modified gradICON 
+
+Previous Research
+------
 * Microwave imaging data to CT images
 * Electrical capacitance tomography
 * Stroke monitoring from microwave images with a loss-compensated backpropagation technique
