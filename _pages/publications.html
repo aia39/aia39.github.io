@@ -4,33 +4,30 @@ title: "Publications"
 permalink: /publications/
 author_profile: true
 ---
-
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
-{% include base_path %}
-
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+<style>
+.pub{display:flex;gap:1.2em;margin-bottom:2em}
+.pub-img{flex:0 0 160px}
+.pub-img img{width:100%;border-radius:4px;box-shadow:0 1px 6px rgba(0,0,0,.2)}
+.pub-body{flex:1;min-width:0;font-size:.8em}
+.pub-body p{margin:0}
+.pub-title{font-weight:bold;font-size:1.1em}
+.pub-body strong{font-weight:normal;font-style:italic;text-decoration:underline}
+.pub summary,.pub-link{display:inline-block;border:1px solid currentColor;border-radius:3px;padding:0 .7em;cursor:pointer;text-decoration:none}
+.pub details{display:inline}
+.pub details[open]{display:block}
+.pub details div{margin:.5em 0;padding:.6em;border-left:3px solid currentColor}
+@media(max-width:600px){.pub{flex-direction:column}.pub-img{flex:none;max-width:240px}}
+</style>
+{% assign pubs = site.publications | sort: "date" | reverse %}
+{% for p in pubs %}
+<div class="pub">
+  <div class="pub-img">{% if p.thumb %}<img src="{{ p.thumb }}" alt="" loading="lazy">{% endif %}</div>
+  <div class="pub-body">
+    <p class="pub-title">{{ p.title }}</p>
+    {{ p.authors | markdownify }}
+    <p><em>{{ p.venue }}</em>, {{ p.date | date: "%Y" }}</p>
+    {% if p.abstract and p.abstract != "" %}<details><summary>Abs</summary><div>{{ p.abstract | markdownify }}</div></details>{% endif %}
+    {% if p.paperurl %}<a class="pub-link" href="{{ p.paperurl }}">HTML</a>{% endif %}
+  </div>
+</div>
+{% endfor %}
