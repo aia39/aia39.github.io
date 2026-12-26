@@ -32,8 +32,9 @@ author_profile: true
         <p class="pub-title">{{ p.title }}</p>
         {{ p.authors | markdownify }}
         <p><em>{{ p.venue }}</em>, {{ p.date | date: "%Y" }}</p>
-        {% if p.abstract and p.abstract != "" %}<details><summary>Abs</summary><div>{{ p.abstract | markdownify }}</div></details>{% endif %}
-        {% if p.paperurl %}<a class="pub-link" href="{{ p.paperurl }}">HTML</a>{% endif %}
+        {% if p.abstract and p.abstract != "" %}<details><summary>Abstract</summary><div>{{ p.abstract | markdownify }}</div></details>{% endif %}
+        {% if p.paperurl %}<a class="pub-link" href="{{ p.paperurl }}">Paper</a>{% endif %}
+        {% if p.code %}<a class="pub-link" href="{{ p.code }}">Code</a>{% endif %}
       </div>
     </div>
     {% endfor %}
