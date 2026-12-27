@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a graduate student in Electrical and Computer Engineering (ECE) at the University of Utah (since Fall 2024) and, since August 2026, working as a Graduate Teaching Assistant in ECE department. From August 2024 to June 2026 I was a Graduate Research Assistant at the [Utah Center for Advanced Imaging Research (UCAIR)](https://medicine.utah.edu/radiology/research/ucair), in the [Cardiovascular MRI group](https://medicine.utah.edu/radiology/research/labs-groups/dibella) of the Department of Radiology. 
+I am a graduate student in Electrical and Computer Engineering (ECE) at the University of Utah (since Fall 2024) and, since August 2026, have been working as a Graduate Teaching Assistant in the ECE department. From August 2024 to June 2026 I was a Graduate Research Assistant at the [Utah Center for Advanced Imaging Research (UCAIR)](https://medicine.utah.edu/radiology/research/ucair), in the [Cardiovascular MRI group](https://medicine.utah.edu/radiology/research/labs-groups/dibella) of the Department of Radiology. 
 
 I received my B.Sc. in Electrical and Electronic Engineering (EEE) from Bangladesh University of Engineering and Technology (BUET), Bangladesh, in 2022. I was born in 1997 and raised in Dhaka, Bangladesh.
 
@@ -23,7 +23,7 @@ Computational imaging with machine learning, MRI, and computer vision. My curren
 * I will be graduate teaching assistant (GTA) for ECE 6545 (Deep Learning For Image Analysis) and ECE 2210 (Electrical Engineering for Non-Majors) from spring 2027.
 * I completed the teaching assistant tasks for ECE 3530 / CS 3130 (Engineering Probability and Statistics)
 * I got my milestone project-based master's in science from Electrical and Computer Engineering on May 1, 2026.
-* I completed the project of Cardiac perfusion and T1w image registration with gradICON from CMR group. With proper reference selection and modified loss, we were able to adapt gradICON in both of the modalities with huge motion.  
+* I completed the project of Cardiac perfusion and T1w image registration with gradICON from CMR group. With proper reference selection and a modified loss, we were able to adapt gradICON to both modalities with large motion.  
 
 
 Ongoing Research
@@ -47,5 +47,3 @@ Skills
 * **Machine learning:** PyTorch, TensorFlow, Keras, OpenCV
 * **Simulation and design:** MATLAB, Proteus, CoppeliaSim (V-REP), COMSOL, PSpice, Eagle
 * **Embedded:** Arduino, Raspberry Pi, STM32, AVR Studio
-
-*"It's hard to beat a person who never gives up."* (Babe Ruth)
