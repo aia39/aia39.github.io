@@ -7,15 +7,24 @@ redirect_from:
   - /about.html
 ---
 
-I am a PhD student in Electrical and Computer Engineering at the University of Utah (since Fall 2024) and, since August 2026, a Graduate Teaching Assistant for ECE 3530 / CS 3130 (Engineering Probability and Statistics). From August 2024 to June 2026 I was a Graduate Research Assistant at the [Utah Center for Advanced Imaging Research (UCAIR)](https://medicine.utah.edu/radiology/research/ucair), in the [Cardiovascular MRI group](https://medicine.utah.edu/radiology/research/labs-groups/dibella) of the Department of Radiology. My advisor is [Dr. Ganesh Adluru](https://medicine.utah.edu/faculty/ganesh-adluru).
+I am a graduate student in Electrical and Computer Engineering (ECE) at the University of Utah (since Fall 2024) and, since August 2026, working as a Graduate Teaching Assistant in ECE department. From August 2024 to June 2026 I was a Graduate Research Assistant at the [Utah Center for Advanced Imaging Research (UCAIR)](https://medicine.utah.edu/radiology/research/ucair), in the [Cardiovascular MRI group](https://medicine.utah.edu/radiology/research/labs-groups/dibella) of the Department of Radiology. 
 
-I received my B.Sc. in Electrical and Electronic Engineering from BUET, Bangladesh, in 2022. I was born in 1997 and raised in Dhaka.
+I received my B.Sc. in Electrical and Electronic Engineering (EEE) from Bangladesh University of Engineering and Technology (BUET), Bangladesh, in 2022. I was born in 1997 and raised in Dhaka, Bangladesh.
 
 **I am looking for a graduate summer internship.** Please reach me at <mdabrar.istiak@utah.edu>.
 
 Research interests
 ------
 Computational imaging with machine learning, MRI, and computer vision. My current project is ungated perfusion cardiac MRI reconstruction using deep learning.
+
+
+**Update** 
+------
+-- I will be graduate teaching assistant (GTA) for ECE 6545 (Deep Learning For Image Analysis) and ECE 2210 (Electrical Engineering for Non-Majors) from spring 2027.
+-- I completed the teaching assistant tasks for ECE 3530 / CS 3130 (Engineering Probability and Statistics)
+-- I got my milestone project-based master's in science from Electrical and Computer Engineering on May 1, 2026.
+-- I completed the project of Cardiac perfusion and T1w image registration with gradICON from CMR group. With proper reference selection and modified loss, we were able to adapt gradICON in both of the modalities with huge motion.  
+
 
 Ongoing Research
 ------
