@@ -15,7 +15,7 @@ I received my B.Sc. in Electrical and Electronic Engineering (EEE) from Banglade
 
 Research interests
 ------
-Computational imaging with machine learning, MRI, and computer vision. My current project is ungated perfusion cardiac MRI reconstruction using deep learning.
+Computational imaging, MRI Imaging, Machine learning, Inverse problems, Biomedical Image and signal processing, and computer vision. 
 
 
 **Recent Update** 
@@ -43,7 +43,7 @@ Previous Research
 
 Skills
 ------
-* **Programming:** Python, C, C++, MATLAB, Verilog, 8055 Assembly, LaTeX
+* **Programming:** Python, MATLAB, C, C++, Verilog, 8055 Assembly, LaTeX
 * **Machine learning:** PyTorch, TensorFlow, Keras, OpenCV
 * **Simulation and design:** MATLAB, Proteus, CoppeliaSim (V-REP), COMSOL, PSpice, Eagle
 * **Embedded:** Arduino, Raspberry Pi, STM32, AVR Studio
