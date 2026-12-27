@@ -18,7 +18,7 @@ Research interests
 Computational imaging with machine learning, MRI, and computer vision. My current project is ungated perfusion cardiac MRI reconstruction using deep learning.
 
 
-**Update** 
+**Recent Update** 
 ------
 * I will be graduate teaching assistant (GTA) for ECE 6545 (Deep Learning For Image Analysis) and ECE 2210 (Electrical Engineering for Non-Majors) from spring 2027.
 * I completed the teaching assistant tasks for ECE 3530 / CS 3130 (Engineering Probability and Statistics)
