@@ -7,9 +7,9 @@ redirect_from:
   - /about.html
 ---
 
-I am a graduate student in Electrical and Computer Engineering (ECE) at the University of Utah (since Fall 2024) and, since August 2026, have been working as a Graduate Teaching Assistant in the ECE department. From August 2024 to June 2026, I worked as a Graduate Research Assistant at the [Utah Center for Advanced Imaging Research (UCAIR)](https://medicine.utah.edu/radiology/research/ucair), in the [Cardiovascular MRI group](https://medicine.utah.edu/radiology/research/labs-groups/dibella) of the Department of Radiology. 
+I am a graduate student in Electrical and Computer Engineering (ECE) at the University of Utah (since Fall 2024). Since Fall 2026, I have been working as a Graduate Teaching Assistant in the ECE department. From August 2024 to June 2026, I worked as a Graduate Research Assistant at the [Utah Center for Advanced Imaging Research (UCAIR)](https://medicine.utah.edu/radiology/research/ucair), in the [Cardiovascular MRI group](https://medicine.utah.edu/radiology/research/labs-groups/dibella) of the Department of Radiology. 
 
-I received my B.Sc. in Electrical and Electronic Engineering (EEE) from Bangladesh University of Engineering and Technology (BUET), Bangladesh, in 2022. I was born in 1997 and raised in Dhaka, Bangladesh.
+I received my B.Sc. in Electrical and Electronic Engineering (EEE) from Bangladesh University of Engineering and Technology (BUET), Bangladesh, in 2022. I was raised in Dhaka, Bangladesh.
 
 **I am looking for a Graduate Summer Internship.** Please reach me at <mdabrar.istiak@utah.edu>.
 
