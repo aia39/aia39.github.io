@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Abrar Akib"
+title                    : "Md Abrar Istiak"
 title_separator          : "-"
 name                     : &name "Md. Abrar Istiak Akib"
-description              : &description "Academic website of Md. Abrar Istiak Akib"
+description              : &description "Academic website of Abrar"
 url                      : https://aia39.github.io
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -23,10 +23,10 @@ repository               : "aia39/aia39.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "https://abrarakibinfo.wordpress.com/wp-content/uploads/2023/08/263750971_930193171023913_2392905561495030330_n.jpg?w=400"
+  avatar           : "/images/my_photo/DSCF0050.jpg?w=400"
   name             : "Md. Abrar Istiak Akib"
   pronouns         : # example: "she/her"  
-  bio              : "PhD student in ECE. Machine learning for MRI and computer vision."
+  bio              : "Graduate student in ECE. Machine learning for MRI imaging and computer vision."
   location         : "Salt Lake City, Utah, USA"
   employer         : "University of Utah"
   uri              : # URL
