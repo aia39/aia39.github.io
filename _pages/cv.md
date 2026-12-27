@@ -18,17 +18,15 @@ Education
 Experience
 ------
 * **Graduate Teaching Assistant**, ECE, University of Utah, Aug 2026 to present
-* **Graduate Research Assistant**, UCAIR, University of Utah, Aug 2024 to June 2026: ungated cardiac perfusion reconstruction with unsupervised deep learning
+* **Graduate Research Assistant**, UCAIR, University of Utah, Aug 2024 to June 2026: Ungated cardiac perfusion reconstruction with unsupervised deep learning
 * **Member, Student & Trainee Advisory Committee**, Dept. of Radiology and Imaging Sciences, 2025 to 2026
-* **Research Assistant**, RIoT Center, IUB, Oct 2022 to July 2024: drone imaging
-* **Teaching Assistant**, CSE, IUB, Oct 2022 to June 2024: computer fundamentals, Python, data structures
+* **Research Assistant**, RIoT Center, IUB, Oct 2022 to July 2024: UAV image analysis for agricultural use
+* **Teaching Assistant**, CSE, IUB, Oct 2022 to June 2024:
+    * CIS 101: Fundamentals of Computer Systems
+    * CSC 101: Introduction to Computer Programming (Python)
+    * CSC 203: Data Structure
 * **Data Annotator (volunteer)**, Bengali.AI, Mar to Jul 2019
 
-Scholarships
-------
-* O. Lew Wood and Yvonne E. Wood Scholarship, 2025
-* ISMRM Trainee (Educational) Stipend, 2025
-* Board General Scholarship (HSC), 2018
 
 Reviewer service
 ------
@@ -37,7 +35,7 @@ Reviewer service
 
 Relevant coursework
 ------
-Biomedical Signals and Measurement, Digital Signal Processing, 3D Reconstruction, Digital Image Processing, Advanced MRI, AI Frontiers in Image Analysis, Random Signals and Processing, Radar and Satellite Communication
+Biomedical Signals and Measurement, Digital Signal Processing, 3D Reconstruction, Digital Image Processing, Advanced MRI, AI Frontiers in Image Analysis, Random Signals and Processing, Radar and Satellite Communication, Deep Learning for Image Analysis
 
 Datasets
 ------
@@ -54,4 +52,6 @@ Supervisors and mentors
 
 Activities
 ------
-European Rover Challenge 2019 with [Team Interplanetar](https://buetinterplanetar.com/), IEEE member, and volunteer for the Bengali.AI grapheme dataset.
+* European Rover Challenge 2019 with [Team Interplanetar](https://buetinterplanetar.com/),
+* IEEE student member
+* Volunteer for the Bengali.AI grapheme dataset.
