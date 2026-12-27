@@ -47,6 +47,7 @@ Supervisors and mentors
 * [Dr. Ganesh Adluru](https://medicine.utah.edu/faculty/ganesh-adluru), University of Utah
 * [Dr. Md. Asiful Islam](https://sites.google.com/view/md-asiful-islam-research/home), BUET
 * [Dr. Taufiq Hasan](http://taufiqhasan.com/), BUET
+* [Dr. Rong-Rong Chen](https://my.ece.utah.edu/~rchen/), University of Utah
 * [Dr. Shah Alam](http://shalam.buet.ac.bd/), BUET
 * [Dr. Mahbubul Syeed](http://msyeed.weebly.com/), IUB
 
