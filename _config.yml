@@ -11,7 +11,7 @@ locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
 title                    : "Md Abrar Istiak"
 title_separator          : "-"
-name                     : &name "Md. Abrar Istiak Akib"
+name                     : &name "Mohammad Abrar Istiak Akib"
 description              : &description "Academic website of Abrar"
 url                      : https://aia39.github.io
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
@@ -24,13 +24,13 @@ repository               : "aia39/aia39.github.io"
 author:
   # Biographic information
   avatar           : "/images/my_photo/DSCF0050.jpg"
-  name             : "Md. Abrar Istiak Akib"
+  name             : "Md Abrar Istiak Akib"
   pronouns         : # example: "she/her"  
   bio              : "Graduate student in ECE. Machine learning for MRI imaging and computer vision."
   location         : "Salt Lake City, Utah, USA"
   employer         : "University of Utah"
   uri              : # URL
-  email            : "mdabrar.istiak@utah.edu"
+  email            : "mdabrar.istiak@utah.edu/ abraristiakakib@gmail.com"
 
   # Academic websites
   academia         : # URL
