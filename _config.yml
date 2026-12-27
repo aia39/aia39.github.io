@@ -23,7 +23,7 @@ repository               : "aia39/aia39.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "/images/publications/my_img.JPG?w=400" 
+  avatar           : "https://abrarakibinfo.wordpress.com/wp-content/uploads/2021/10/img_9231-copy.jpg?w=400" 
   name             : "Md. Abrar Istiak Akib"
   pronouns         : # example: "she/her"  
   bio              : "Graduate student in ECE. Machine learning for MRI imaging and computer vision."
