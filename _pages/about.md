@@ -20,10 +20,10 @@ Computational imaging with machine learning, MRI, and computer vision. My curren
 
 **Recent Update** 
 ------
-* I will be graduate teaching assistant (GTA) for ECE 6545 (Deep Learning For Image Analysis) and ECE 2210 (Electrical Engineering for Non-Majors) from spring 2027.
-* I completed the teaching assistant tasks for ECE 3530 / CS 3130 (Engineering Probability and Statistics)
-* I got my milestone project-based master's in science from Electrical and Computer Engineering on May 1, 2026.
-* I completed the project of Cardiac perfusion and T1w image registration with gradICON from CMR group. With proper reference selection and a modified loss, we were able to adapt gradICON to both modalities with large motion.  
+* 11 January, 2027 - I will be a graduate teaching assistant (GTA) for ECE 6545 (Deep Learning for Image Analysis) and ECE 2210 (Electrical Engineering for Non-Majors) starting in spring 2027.
+* 18 December, 2026 - I completed the teaching assistant tasks for ECE 3530 / CS 3130 (Engineering Probability and Statistics)
+* 1 May, 2026 - I got my milestone project-based Master of Science in Electrical and Computer Engineering.
+* 22 May, 2026 - I completed the project on cardiac perfusion and T1w image registration with gradICON from the CMR group. With proper reference selection and a modified loss, we were able to adapt gradICON to both modalities with large motion.  
 
 
 Ongoing Research
