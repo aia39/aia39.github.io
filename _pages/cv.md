@@ -6,7 +6,7 @@ redirect_from:
   - /resume
 ---
 
-[Download CV (PDF)](/files/Abrar_Akib_CV.pdf)
+[Download CV (PDF)](/files/mdabrar_CV_academic.pdf)
 
 Education
 ------
